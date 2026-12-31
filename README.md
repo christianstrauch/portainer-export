@@ -43,7 +43,7 @@ No Arcane API access is required, and no third-party Python packages are needed 
    export PORTAINER_API_KEY="ptr_your_token_here"
 
    python3 export_portainer.py \
-     --url [https://portainer.example.com:9443](https://portainer.example.com:9443) \
+     --url https://portainer.example.com:9443 \
      --portainer-data-dir /var/lib/docker/volumes/portainer_data/_data \
      --include-backup
 
