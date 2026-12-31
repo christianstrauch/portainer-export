@@ -1,0 +1,17 @@
+# Exported Portainer data & backups (contains sensitive configs and plaintext .env files)
+portainer-export-*/
+portainer-backup-*.tar.gz
+*.env
+.env
+
+# Secret input files
+*.key
+*.pem
+*.token
+api_key*
+backup_password*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
