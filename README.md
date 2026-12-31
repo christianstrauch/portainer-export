@@ -148,4 +148,4 @@ This tool intentionally remains read-only and Portainer-only. If you want automa
 
 ## License
 
-Add your preferred license file (for example, MIT) before publishing.
+MIT
